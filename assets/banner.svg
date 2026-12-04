@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="t">
+  <title id="t">Vibhu Mishra: backend developer, data engineer and AI agent developer</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#2D4552"/>
+    </pattern>
+    <clipPath id="card"><rect width="1280" height="320" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .packet { animation: drop 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+    .late { animation-delay: 1.4s; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes drop { 0% { transform: translateY(0); opacity: 0; } 10%, 75% { opacity: 1; } 100% { transform: translateY(26px); opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .packet { display: none; } .pulse { animation: none; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="#13222B"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+  </g>
+
+  <text x="64" y="84" class="mono" font-size="16" fill="#97AAAE">github.com/vibhuthespeedst</text>
+  <text x="60" y="170" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="#E2EAE8">Vibhu Mishra</text>
+  <text x="64" y="218" class="sans" font-size="25" font-weight="600" fill="#8AA8FF">Backend developer  ·  Data engineer  ·  AI agent developer</text>
+  <text x="64" y="262" class="mono" font-size="16" fill="#97AAAE">Bengaluru, India  ·  open to remote work</text>
+
+  <g class="mono" font-size="15">
+    <text x="896" y="56" fill="#E2EAE8" font-weight="600">career_pipeline</text>
+
+    <rect x="896" y="72" width="320" height="50" rx="6" fill="#1A2E39" stroke="#5BC58C" stroke-width="1.5"/>
+    <circle cx="918" cy="97" r="5" fill="#5BC58C"/>
+    <text x="934" y="102" fill="#E2EAE8">btech_iiit_surat</text>
+    <text x="1196" y="102" fill="#5BC58C" text-anchor="end">success</text>
+
+    <line x1="928" y1="124" x2="928" y2="152" stroke="#97AAAE" stroke-width="1.5"/>
+    <path d="M923 148 L933 148 L928 156 Z" fill="#97AAAE"/>
+    <circle class="packet" cx="928" cy="126" r="3.5" fill="#5BC58C"/>
+
+    <rect x="896" y="158" width="320" height="50" rx="6" fill="#1A2E39" stroke="#5BC58C" stroke-width="1.5"/>
+    <circle cx="918" cy="183" r="5" fill="#5BC58C"/>
+    <text x="934" y="188" fill="#E2EAE8">intern_sigmoid</text>
+    <text x="1196" y="188" fill="#5BC58C" text-anchor="end">success</text>
+
+    <line x1="928" y1="210" x2="928" y2="238" stroke="#97AAAE" stroke-width="1.5"/>
+    <path d="M923 234 L933 234 L928 242 Z" fill="#97AAAE"/>
+    <circle class="packet late" cx="928" cy="212" r="3.5" fill="#5BC58C"/>
+
+    <rect x="896" y="244" width="320" height="50" rx="6" fill="#1A2E39" stroke="#E7B247" stroke-width="1.5"/>
+    <circle class="pulse" cx="918" cy="269" r="5" fill="#E7B247"/>
+    <text x="934" y="274" fill="#E2EAE8">swe_314e</text>
+    <text x="1196" y="274" fill="#E7B247" text-anchor="end">running</text>
+  </g>
+</svg>
