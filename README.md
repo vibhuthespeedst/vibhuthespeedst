@@ -1,9 +1,9 @@
 <img src="assets/banner.svg" alt="Vibhu Mishra: backend developer, data engineer and AI agent developer" width="100%">
 
 <p align="center">
-  <a href="https://vibhuthespeedst.github.io"><img src="https://img.shields.io/badge/Portfolio-2148C9?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://vibhuthespeedst.github.io"><img src="https://img.shields.io/badge/Portfolio-1E40AF?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/vibhu-mishra-61a261264"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:vibhucr07@gmail.com"><img src="https://img.shields.io/badge/Email-vibhucr07%40gmail.com-13222B?style=for-the-badge" alt="Email: vibhucr07@gmail.com"></a>
+  <a href="mailto:vibhucr07@gmail.com"><img src="https://img.shields.io/badge/Email-vibhucr07%40gmail.com-6D28D9?style=for-the-badge" alt="Email: vibhucr07@gmail.com"></a>
 </p>
 
 I work at [314e Corporation](https://www.314e.com/) on healthcare data: an MCP server and an AI agent that write and check SQL, a knowledge graph of an EMR's data dictionary, and SQL and PL/SQL on Cerner Millennium mapped to FHIR. In my free time I fix bugs in open source, mostly in Go.

@@ -1,56 +1,94 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="t">
   <title id="t">Vibhu Mishra: backend developer, data engineer and AI agent developer</title>
   <defs>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#2D4552"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="0.55" stop-color="#6D28D9"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
-    <clipPath id="card"><rect width="1280" height="320" rx="14"/></clipPath>
+    <clipPath id="card"><rect width="1280" height="320" rx="16"/></clipPath>
   </defs>
   <style>
-    .sans { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .sans { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; }
     .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
-    .packet { animation: drop 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
-    .late { animation-delay: 1.4s; }
-    .pulse { animation: pulse 1.8s ease-in-out infinite; }
-    @keyframes drop { 0% { transform: translateY(0); opacity: 0; } 10%, 75% { opacity: 1; } 100% { transform: translateY(26px); opacity: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @media (prefers-reduced-motion: reduce) { .packet { display: none; } .pulse { animation: none; } }
+    .ring { animation: ring 2.6s ease-in-out infinite; transform-origin: 1010px 160px; }
+    @keyframes ring { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 0.15; transform: scale(1.12); } }
+    @media (prefers-reduced-motion: reduce) { .packets { display: none; } .ring { animation: none; } }
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="1280" height="320" fill="#13222B"/>
-    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <circle cx="1060" cy="40" r="260" fill="url(#glowA)"/>
+    <circle cx="180" cy="330" r="260" fill="url(#glowB)"/>
+    <rect width="1280" height="320" fill="url(#grid)"/>
   </g>
 
-  <text x="64" y="84" class="mono" font-size="16" fill="#97AAAE">github.com/vibhuthespeedst</text>
-  <text x="60" y="170" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="#E2EAE8">Vibhu Mishra</text>
-  <text x="64" y="218" class="sans" font-size="25" font-weight="600" fill="#8AA8FF">Backend developer  ·  Data engineer  ·  AI agent developer</text>
-  <text x="64" y="262" class="mono" font-size="16" fill="#97AAAE">Bengaluru, India  ·  open to remote work</text>
+  <text x="64" y="80" class="mono" font-size="16" fill="#FFFFFF" fill-opacity="0.75">github.com/vibhuthespeedst</text>
+  <text x="60" y="164" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="#FFFFFF">Vibhu Mishra</text>
 
-  <g class="mono" font-size="15">
-    <text x="896" y="56" fill="#E2EAE8" font-weight="600">career_pipeline</text>
+  <g class="sans" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">
+    <rect x="64" y="190" width="196" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.4"/>
+    <text x="162" y="216">Backend developer</text>
+    <rect x="272" y="190" width="160" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.4"/>
+    <text x="352" y="216">Data engineer</text>
+    <rect x="444" y="190" width="206" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.4"/>
+    <text x="547" y="216">AI agent developer</text>
+  </g>
 
-    <rect x="896" y="72" width="320" height="50" rx="6" fill="#1A2E39" stroke="#5BC58C" stroke-width="1.5"/>
-    <circle cx="918" cy="97" r="5" fill="#5BC58C"/>
-    <text x="934" y="102" fill="#E2EAE8">btech_iiit_surat</text>
-    <text x="1196" y="102" fill="#5BC58C" text-anchor="end">success</text>
+  <text x="64" y="272" class="sans" font-size="17" fill="#FFFFFF" fill-opacity="0.85">Bengaluru, India  ·  open to remote work</text>
 
-    <line x1="928" y1="124" x2="928" y2="152" stroke="#97AAAE" stroke-width="1.5"/>
-    <path d="M923 148 L933 148 L928 156 Z" fill="#97AAAE"/>
-    <circle class="packet" cx="928" cy="126" r="3.5" fill="#5BC58C"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5">
+    <line x1="875" y1="72" x2="1010" y2="160"/>
+    <line x1="1160" y1="70" x2="1010" y2="160"/>
+    <line x1="850" y1="165" x2="1010" y2="160"/>
+    <line x1="1185" y1="168" x2="1010" y2="160"/>
+    <line x1="880" y1="258" x2="1010" y2="160"/>
+    <line x1="1150" y1="258" x2="1010" y2="160"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="4 5">
+    <line x1="875" y1="72" x2="1160" y2="70"/>
+    <line x1="875" y1="72" x2="850" y2="165"/>
+    <line x1="850" y1="165" x2="880" y2="258"/>
+    <line x1="1185" y1="168" x2="1150" y2="258"/>
+    <line x1="880" y1="258" x2="1150" y2="258"/>
+  </g>
 
-    <rect x="896" y="158" width="320" height="50" rx="6" fill="#1A2E39" stroke="#5BC58C" stroke-width="1.5"/>
-    <circle cx="918" cy="183" r="5" fill="#5BC58C"/>
-    <text x="934" y="188" fill="#E2EAE8">intern_sigmoid</text>
-    <text x="1196" y="188" fill="#5BC58C" text-anchor="end">success</text>
+  <g class="packets" fill="#FFFFFF">
+    <circle r="3.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M875 72 L1010 160"/></circle>
+    <circle r="3.5"><animateMotion dur="3s" begin="0.8s" repeatCount="indefinite" path="M1160 70 L1010 160"/></circle>
+    <circle r="3.5"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M850 165 L1010 160"/></circle>
+    <circle r="3.5"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M1185 168 L1010 160"/></circle>
+    <circle r="3.5"><animateMotion dur="3.2s" begin="1.9s" repeatCount="indefinite" path="M880 258 L1010 160"/></circle>
+    <circle r="3.5"><animateMotion dur="2.7s" begin="1.1s" repeatCount="indefinite" path="M1150 258 L1010 160"/></circle>
+  </g>
 
-    <line x1="928" y1="210" x2="928" y2="238" stroke="#97AAAE" stroke-width="1.5"/>
-    <path d="M923 234 L933 234 L928 242 Z" fill="#97AAAE"/>
-    <circle class="packet late" cx="928" cy="212" r="3.5" fill="#5BC58C"/>
+  <g class="sans" font-size="15" font-weight="600" text-anchor="middle">
+    <rect x="839" y="56" width="72" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="875" y="77" fill="#312E81">MCP</text>
+    <rect x="1125" y="54" width="70" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="1160" y="75" fill="#312E81">RAG</text>
+    <rect x="805" y="149" width="90" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="850" y="170" fill="#312E81">Python</text>
+    <rect x="1157" y="152" width="56" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="1185" y="173" fill="#312E81">Go</text>
+    <rect x="847" y="242" width="66" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="880" y="263" fill="#312E81">SQL</text>
+    <rect x="1114" y="242" width="72" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="1150" y="263" fill="#312E81">FHIR</text>
 
-    <rect x="896" y="244" width="320" height="50" rx="6" fill="#1A2E39" stroke="#E7B247" stroke-width="1.5"/>
-    <circle class="pulse" cx="918" cy="269" r="5" fill="#E7B247"/>
-    <text x="934" y="274" fill="#E2EAE8">swe_314e</text>
-    <text x="1196" y="274" fill="#E7B247" text-anchor="end">running</text>
+    <rect class="ring" x="940" y="132" width="140" height="56" rx="28" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="946" y="138" width="128" height="44" rx="22" fill="#FFFFFF"/>
+    <text x="1010" y="166" font-size="17" font-weight="700" fill="#6D28D9">AI agents</text>
   </g>
 </svg>
